@@ -1,4 +1,4 @@
-Welcome to the Learn-Java- wiki!
+## Welcome to the Learn-Java- wiki!
 ### Arr.java
 **Code:**
 ```java
@@ -39,3 +39,63 @@ You can use the Arrays.sort(nums) method to sort the elements of the array in as
 After sorting the array, it will output the following:
 
 `[100, 200, 400, 700, 1100]`
+
+---
+
+### Arr_insert.java
+**Code:**
+
+```java
+import java.util.Arrays;
+import java.util.List;
+
+
+
+public class Main {
+        public static void main(String[] args){
+        
+        Array nums = new Array(4);
+        nums.insert(100);
+        nums.insert(200);
+        nums.insert(300);
+        nums.insert(400);
+        nums.print();
+        
+        nums.removeAt(2);
+        
+        System.out.println(nums.indexOf(400));
+        
+        
+        }
+
+
+}
+
+```
+This code defines a custom class called Array that appears to mimic the behavior of a standard array in Java. The Array class has a constructor that takes an integer value as a parameter, which is used to set the initial size of the array.
+
+The insert() method is used to add elements to the array, and the removeAt() method is used to remove an element at a specific index.
+
+The print() method is used to print the contents of the array.
+The indexOf(400) is used to find the index of an element in the array which have the value of 400.
+
+It should be noted that it's not a good practice to create a custom class to mimic the behavior of standard array in Java. Java already has built-in support for arrays and array-like data structures like java.util.List. There are also other libraries available in Java, such as Apache Commons Lang and Guava, which provides additional array and list utilities. It is better to use them instead of creating a custom array class.
+
+You can use the List class to accomplish the same thing and the List class has the advantage of being a part of the Java standard library, which makes it more convenient to use and share with others.
+```Java
+List<Integer> nums = new ArrayList<>();
+nums.add(100);
+nums.add(200);
+nums.add(300);
+nums.add(400);
+System.out.println(nums);
+
+nums.remove(2);
+System.out.println(nums);
+
+System.out.println(nums.indexOf(400));
+```
+It's also easy to sort the List using the Collections.sort() method in the standard library.
+
+`Collections.sort(nums);`
+

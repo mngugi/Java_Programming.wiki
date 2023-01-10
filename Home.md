@@ -99,3 +99,42 @@ It's also easy to sort the List using the Collections.sort() method in the stand
 
 `Collections.sort(nums);`
 
+---
+
+### Array.java
+**Code:**
+
+```Java
+public class Array {
+        private int[] items;
+        private int count;
+        
+        public Array(int length){
+           items = new int[length];
+                
+        }
+        public void print(){
+        
+           for (in i = 0; i < count; i++)
+              System.out.println(items[i]);
+        
+        }
+
+}
+```
+A basic implementation of an array class in Java. It has a private int[] variable named "items" which will be used to store the elements of the array, and a private int variable named "count" which will keep track of the number of elements in the array.
+
+The class also has a constructor that takes an int argument "length", which is used to initialize the "items" array. And it has a public method "print" that iterates through the "items" array and prints each element on a separate line.
+
+There is an issue with the print method though. The for loop is using "in" instead of "int" as the data type of the loop variable, which will cause a compile error. That should be fixed. Also it would be better to check if the array is empty before trying to print elements.
+```java
+        public void print(){
+          if (count == 0) {
+              System.out.println("Array is empty");
+          } else {
+            for (int i = 0; i < count; i++)
+              System.out.println(items[i]);
+          }
+        }
+```
+Also, to make this class more usable, you may want to add methods to insert and remove elements from the array, and also a way to access the elements by index.

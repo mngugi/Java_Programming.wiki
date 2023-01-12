@@ -2,7 +2,7 @@
 ### Arr.java
 **Code:**
 ```java
-import java.util.Arrays;
+import java. util.Arrays;
 
 
 public class Main {

@@ -138,3 +138,60 @@ There is an issue with the print method though. The for loop is using "in" inste
         }
 ```
 Also, to make this class more usable, you may want to add methods to insert and remove elements from the array, and also a way to access the elements by index.
+### Compute_CircleArea.java
+**Code:**
+```Java
+public class Main {
+   public static void main(String[] args){
+   
+   double r;
+   double Area;
+   double pi;
+   
+   r = 23;
+   pi = 3.14159;
+   Area = r*r * pi;
+   
+   System.out.println("Area of a Circle is\n" +Area);
+   
+   }
+
+}
+```
+This is a Java program that calculates the area of a circle with a radius of 23 and outputs the result to the console. The variable "r" is used to store the radius of the circle, "pi" is used to store the value of pi (3.14159 in this case), and "Area" is used to store the calculated area of the circle (r*r * pi). The program then uses the "System.out.println" method to output the message "Area of a Circle is" followed by the calculated area of the circle.
+
+---
+
+### Compute_CircleArea_input.java
+**Code:**
+```Java
+import java.util.Scanner;
+
+public class Main {
+   public static void main(String[] args){
+   
+   Scanner input = new Scanner(System.in);
+   double r;
+   double Area;
+   double pi;
+   
+   
+   pi = 3.14159;
+   
+   System.out.println("Enter radius: ");
+   r = input.nextDouble();
+   Area = r*r * pi;
+   
+   System.out.println("Area of a Circle is\n" +Area);
+   
+   }
+
+
+}
+```
+This Java program calculates the area of a circle based on user input. The program uses the Scanner class to take input from the user. The variable "r" is used to store the radius of the circle entered by the user, "pi" is used to store the value of pi (3.14159 in this case), and "Area" is used to store the calculated area of the circle (r*r * pi). The program first prompts the user to "Enter radius: " and then assigns the value entered by the user to the variable "r" using the nextDouble() method of the Scanner class. Then it calculates the area of the circle and prints the message "Area of a Circle is" followed by the calculated area of the circle using the "System.out.println" method.
+
+---
+
+
+

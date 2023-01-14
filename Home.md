@@ -131,6 +131,10 @@ There is an issue with the print method though. The for loop is using "in" inste
         }
 ```
 Also, to make this class more usable, you may want to add methods to insert and remove elements from the array, and also a way to access the elements by index.
+
+---
+
+
 ### Compute_CircleArea.java
 **Code:**
 ```Java
@@ -184,6 +188,7 @@ public class Main {
 This Java program calculates the area of a circle based on user input. The program uses the Scanner class to take input from the user. The variable "r" is used to store the radius of the circle entered by the user, "pi" is used to store the value of pi (3.14159 in this case), and "Area" is used to store the calculated area of the circle (r*r * pi). The program first prompts the user to "Enter radius: " and then assigns the value entered by the user to the variable "r" using the nextDouble() method of the Scanner class. Then it calculates the area of the circle and prints the message "Area of a Circle is" followed by the calculated area of the circle using the "System.out.println" method.
 
 ---
+
 ### Compute_mean_input.java
 **Code:**
 
@@ -218,7 +223,6 @@ This Java program calculates the mean of three integers entered by the user. The
 
 import java.applet.Applet;
 import java.awt.Graphics;
-
 
 public class Ducky extends JApplet
 {
@@ -296,7 +300,9 @@ The Main class has four instance variables: "fruit" which is a string variable w
 In the main method, an instance of the Main class is created using the new keyword, named 'class_object'. The program then uses the "System.out.println" method to output two messages, the first one is "Number of Fruits: Apples 60" and the second one is "Number of Vegetables: Carrots 45". The first message is composed by concatenating the string "Number of Fruits: " with the value of the "fruit" variable and the value of the "num1" variable using the + operator, the second message is composed by concatenating the string "Number of Vegetables: " with the value of the "vegetable" variable and the value of the "num2" variable using the + operator.
 
 It's important to note that, the variables are instance variables and they are not static, so, in this case, the program creates an instance of the Main class to access those variables.
+
 ---
+
 ### classes.java
 **Code:**
 ```Java
@@ -371,6 +377,7 @@ The second for loop is an enhanced for loop, also known as a "for-each" loop, wh
 However, the second for loop, the print statement is using System.out.println(fruits); instead of System.out.println(i); which will print the whole array ["Apple","Banana", "Orange"] in each iteration instead of the current element.
 
 ---
+
 ### forbreak.java
 **Code:**
 ```java
@@ -399,6 +406,7 @@ If the value of "i" is not equal to 4, the program will print the value of "i" t
 In summary, this program will print the numbers from 0 to 9 to the console, except for the number 4, which will be skipped.
 
 ---
+
 ### forloop.java
 **Code:**
 

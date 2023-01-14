@@ -200,7 +200,7 @@ public class Main {
     int mean = (num1+num2+num3)/3;
     System.out.println("The mean value is:  " +mean);
     
-        
+       
    }
 
 }
@@ -233,6 +233,8 @@ public class Ducky extends JApplet
 
 ```
 This is a Java applet program that displays the message "Hello World" on the screen. The program is a subclass of the Applet class, which is a built-in Java class for creating applets. The program overrides the paint() method of the Applet class, which is called automatically when the applet is run. Inside the paint() method, the program uses the drawString() method of the Graphics class to display the message "Hello World" at the coordinates (20, 20) on the screen. The program extends JApplet class, JApplet is a class from javax.swing package that you can use to create an Applet, but it is not the only way to create an Applet.
+
+---
 
 ### classes.java
 **Code:**
@@ -294,7 +296,7 @@ The Main class has four instance variables: "fruit" which is a string variable w
 In the main method, an instance of the Main class is created using the new keyword, named 'class_object'. The program then uses the "System.out.println" method to output two messages, the first one is "Number of Fruits: Apples 60" and the second one is "Number of Vegetables: Carrots 45". The first message is composed by concatenating the string "Number of Fruits: " with the value of the "fruit" variable and the value of the "num1" variable using the + operator, the second message is composed by concatenating the string "Number of Vegetables: " with the value of the "vegetable" variable and the value of the "num2" variable using the + operator.
 
 It's important to note that, the variables are instance variables and they are not static, so, in this case, the program creates an instance of the Main class to access those variables.
-
+---
 ### classes.java
 **Code:**
 ```Java

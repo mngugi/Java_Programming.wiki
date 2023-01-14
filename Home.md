@@ -428,3 +428,50 @@ It uses the variable "i" to iterate through the "fruits" array, and on each iter
 It will print the same array 3 times on the console, instead of the current element of the array which is the expected output, to print the current element you should use System.out.println(i);
 
 ---
+
+### forloop_2.java
+**Code:**
+```java
+public class Main {
+	public static void main(String[] args){
+	for (int k = 0; k < 5; k++ )
+		System.out.println("numbers"  +k);
+		
+	}
+}
+
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, there is a for loop that uses the variable "k" as a loop counter. The loop starts with the value of "k" as 0 and continues to execute as long as "k" is less than 5.
+On each iteration, it prints the string "numbers" concatenated with the current value of k using the statement System.out.println("numbers" +k);. So the output will be "numbers0", "numbers1", "numbers2", "numbers3" and "numbers4"
+
+This program will print the numbers from 0 to 4 on the console with the string "numbers" before each number.
+
+---
+
+### forloop_MathAdd.java
+**Code:**
+```java
+public class Main {
+	public static void main(String[] args){
+	
+	int add = 0;
+	for (int k = 0; k < 5; k++ ){
+			
+		add = add + k;
+	
+	}
+
+	System.out.println("numbers: "  +add);
+	}
+}
+
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, there is a for loop that uses the variable "k" as a loop counter. The loop starts with the value of "k" as 0 and continues to execute as long as "k" is less than 5.
+
+There's an integer variable add initialized with 0, and on each iteration of the loop, the current value of "k" is added to the add variable using the statement add = add + k;
+
+After the for loop, the program prints the final value of the add variable concatenated with the string "numbers: " using the statement System.out.println("numbers: " +add);.
+
+This program will print the sum of numbers from 0 to 4 on the console with the string "numbers: " before the sum. The sum would be 10.
+
+---

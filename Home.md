@@ -228,7 +228,7 @@ public class Ducky extends JApplet
 	{
 		g.drawString("Hello World", 20, 20);
 	}
-	 
+	
 }
 
 ```
@@ -321,4 +321,100 @@ Then the program uses the "System.out.println" method to output the value of the
 Since the variable x is an instance variable, it has a different value for each object, but in this case, the value of the variable is the same for both instances of the Main class and it is not modified inside the main method, so the two System.out.println lines will print the same value, which is 100.
 
 ---
+### condtions.java
+**Code:**
 
+```java
+public class Main {
+  public static void main(String[] args) {
+  
+  if (21 <= 20)
+  {
+  System.out.println(true);
+  } else if (21 >= 21){
+  System.out.println(false);
+  }
+  
+  }
+
+}
+
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, an "if-else" statement is used to check if 21 is less than or equal to 20. If this evaluates to true, the program prints "true" to the console. If not, it then checks if 21 is greater than or equal to 21, if so it will print "false" to the console.
+
+The if condition will never be true, so the program will only output "false"
+
+---
+
+### for.java
+**Code:**
+
+```java
+public class Main{
+   public static void main(String[] args) {
+    for (int i = 0; i < 10; i++)
+     System.out.println(i);
+     
+     String[] fruits = {"Apple","Banana", "Orange"};
+     for (String i : fruits)
+     System.out.println(fruits);
+    
+      }
+}
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, there are two for loops. The first for loop uses the variable "i" and iterates from 0 to 9, printing the value of "i" to the console on each iteration.
+
+The second for loop is an enhanced for loop, also known as a "for-each" loop, which is used to iterate over an array or collection. It uses the variable "i" to iterate through the "fruits" array, and on each iteration, it prints the value of "i" to the console.
+
+However, the second for loop, the print statement is using System.out.println(fruits); instead of System.out.println(i); which will print the whole array ["Apple","Banana", "Orange"] in each iteration instead of the current element.
+
+---
+### forbreak.java
+**Code:**
+```java
+public class Main{
+  public static void main(String[] args){
+
+int i = 0;
+while (i < 10) {
+  if (i == 4) {
+    i++;
+    continue;
+  }
+  System.out.println(i);
+  i++;
+}
+}
+
+}
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, there is a "while" loop. The loop uses the variable "i" as the loop counter and it starts with the value of 0. The loop continues to execute as long as the value of "i" is less than 10.
+
+Inside the loop, there is an "if" statement that checks if the value of "i" is equal to 4. If this evaluates to true, the program increases the value of "i" by 1 and then uses the "continue" statement to skip the rest of the current iteration of the loop, and move to the next iteration.
+
+If the value of "i" is not equal to 4, the program will print the value of "i" to the console and then increase the value of "i" by 1.
+
+In summary, this program will print the numbers from 0 to 9 to the console, except for the number 4, which will be skipped.
+
+---
+### forloop.java
+**Code:**
+
+```java
+public class Main{
+   public static void main(String[] args) {
+         
+     String[] fruits = {"Apple","Banana", "Orange"};
+     for (String i : fruits)
+     System.out.println(fruits);
+       
+   }
+}
+
+```
+This code defines a class "Main" that contains a "main" method. Inside the main method, there's an enhanced for loop, also known as a "for-each" loop, which is used to iterate over an array or collection.
+It uses the variable "i" to iterate through the "fruits" array, and on each iteration, it prints the whole array ["Apple","Banana", "Orange"] using the statement System.out.println(fruits);. The current element 'i' is not being used inside the print statement.
+
+It will print the same array 3 times on the console, instead of the current element of the array which is the expected output, to print the current element you should use System.out.println(i);
+
+---

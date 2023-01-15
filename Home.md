@@ -1,7 +1,9 @@
 ## Welcome to the Learn-Java- wiki!
 ## Installing Eclipse on Linux:
+```
 `sudo dnf install -y java-17-openjdk-devel`
 `java -version`
+```
 **Output**
 ```
 `openjdk version "17.0.3" 2022-04-19`

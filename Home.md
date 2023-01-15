@@ -2,7 +2,7 @@
 ## Installing Eclipse on Linux:
 `sudo dnf install -y java-17-openjdk-devel`
 `java -version`
-Output
+**Output**
 ```
 `openjdk version "17.0.3" 2022-04-19`
 `OpenJDK Runtime Environment 21.9 (build 17.0.3+7)`

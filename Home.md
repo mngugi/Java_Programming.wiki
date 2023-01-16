@@ -20,6 +20,13 @@ tar -xzvf eclipse-inst-jre-linux64.tar.gz
 cd eclipse-installer/
 ./eclipse-inst
 ```
+## Installing Apache NetBeans IDE using snap ->  Fedora Distro:
+```Html
+sudo dnf install snapd
+sudo ln -s /var/lib/snapd/snap /snap
+sudo snap install netbeans --classic
+```
+
 
 ### Arr.java
 **Code:**

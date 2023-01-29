@@ -823,4 +823,230 @@ It is important to note that if this class is intended to be used as a blueprint
 
 ---
 
+### mapHash.java
+**Code:**
 
+```java
+import java.util.HashMap;
+
+public class Main {
+  public static void main(String[] args) {
+    HashMap<String, String> capitalCities = new HashMap<String, String>();
+    capitalCities.put("England", "London");
+    capitalCities.put("Germany", "Berlin");
+    capitalCities.put("Norway", "Oslo");
+    capitalCities.put("USA", "Washington DC");
+    System.out.println(capitalCities); 
+  }
+}
+
+```
+This code creates a HashMap object called "capitalCities" which stores key-value pairs. The keys are strings representing countries, and the values are strings representing their respective capital cities. The code then adds four key-value pairs to the HashMap using the put() method. It adds "England" as a key and "London" as its value, "Germany" as a key and "Berlin" as its value, "Norway" as a key and "Oslo" as its value, and "USA" as key and "Washington DC" as its value. Finally, the code prints the entire HashMap using the println() method. The output will be like this: {USA=Washington DC, Germany=Berlin, England=London, Norway=Oslo}
+
+---
+
+### methods.java
+**Code:**
+
+```Java
+public class Main{
+   static void method_one(){
+   System.out.println("Learn English, German, Swahili and French");
+   
+   }
+   
+   public static void main(String[] args){
+      method_one();
+      method_one();
+      method_one();
+      method_one();
+      method_one();
+   
+   }
+
+}  
+
+```
+This program defines a static method called method_one() that simply prints out the string "Learn English, German, Swahili and French". In the main() method, the program then calls this method five times in a row. So when the program runs, it will output the string "Learn English, German, Swahili and French" five times.
+
+### method1.java
+**Code:**
+
+```Java
+public class Main{
+   static void method1(String Fruit_name){
+   System.out.println(Fruit_name + " Orange");
+        
+   }
+   
+   public static void  main(String[] args){
+   
+      method1("which fruit has a Color is yellow or green?" );
+         
+   }
+
+}
+
+```
+This code defines a class called Main, which has a static method called method1. The method takes in a String parameter called Fruit_name. The method then prints out the value of the Fruit_name parameter followed by the string " Orange". In the main method, the method1 is called with the argument "which fruit has a Color is yellow or green?" and it will print out "which fruit has a Color is yellow or green? Orange" when run.
+
+### method2.java
+**Code:**
+
+```Java
+public class Main{
+   static void compare(int num){
+   if (num <= 32){
+   System.out.println("Wrong Number");
+   
+   } else {
+   System.out.println("Re-enter number ");
+   
+   }
+   
+  }
+   
+public static void main(String[] args){
+   compare(22);
+  }
+}
+
+```
+This Java code defines a class called Main, which contains a static method called compare. The compare method takes an integer argument called num, and compares it to the value 32. If the value of num is less than or equal to 32, the method prints "Wrong Number". Otherwise, it prints "Re-enter number". The main method of the class then calls the compare method and passes in the value 22 as the argument. So when the program is executed, it will print "Wrong Number".
+
+### method3.java
+**Code:**
+
+```Java
+public class Main {
+static int method3(int x, int y){
+   return x / y ; 
+   
+}
+
+static double method3_one(double x, double y){
+    return x*y ;
+
+}
+
+public static void main(String[] args){
+   int numA = method3(100, 20);
+   double numB = method3_one(10.2, 2.20);
+   System.out.println("Math func int =  " + numA);
+   System.out.println("Math func double =  " + numB);
+  }
+
+}
+
+```
+This Java code defines a class called Main, which contains two static methods called method3 and method3_one. The method3 takes two integer arguments (x and y) and returns the result of x divided by y. The method3_one takes two double arguments (x and y) and returns the result of x multiplied by y.
+
+The main method of the class creates two variables, numA and numB, and assigns them the values returned by calling the method3 and method3_one respectively, with the arguments (100, 20) and (10.2, 2.20) respectively.
+
+Then, the main method prints out the values of the variables numA and numB, along with a string "Math func int =" and "Math func double =" respectively.
+
+So when the program is executed, it will print "Math func int = 5" and "Math func double = 22.44"
+
+### method4.java
+**Code:**
+
+```Java
+public class Main{
+   public static void main(String[] args){
+      int result = sum(5);
+      System.out.println(result);
+   
+   }
+   
+   public static int sum(int i){
+      if (i > 0) {
+        return i + sum(i -1);
+      
+      } else {
+      
+       return 0;
+      }
+   
+   }
+
+}
+
+```
+This Java code defines a class called Main, which contains a main method and a method called sum.
+
+The main method calls the sum method, passing the value 5 as an argument, and assigns the returned value to the variable "result". Then it prints out the value of "result"
+
+The sum method takes an integer argument "i" and uses a recursive approach to calculate the sum of integers from 1 to i.
+The method first checks if the passed argument is greater than 0, if it's true, it adds the current value of i to the value returned by calling the sum method again with an argument of i-1.
+This process continues until the passed argument is no longer greater than 0, at that point, the method returns 0.
+
+So when the program is executed, it will print "15", because 1 + 2 + 3 + 4 + 5 = 15
+
+### method_overload.java
+**Code:**
+```Java
+public class Main {
+    static int plusMethodInt(int x, int y) {
+      return x + y;
+    }
+    
+    static double plusMethodDouble(double x, double y) {
+      return x + y;
+    }
+    
+public static void main(String[] args) {
+      int myNum1 = plusMethodInt(8, 5);
+      double myNum2 = plusMethodDouble(4.3, 6.26);
+      System.out.println("int: " + myNum1);
+      System.out.println("double: " + myNum2);
+   }
+
+}
+
+
+```
+This Java code defines a class called Main, which contains two static methods called plusMethodInt and plusMethodDouble.
+The plusMethodInt method takes two integer arguments (x and y) and returns the sum of x and y.
+The plusMethodDouble method takes two double arguments (x and y) and returns the sum of x and y.
+
+In the main method, it creates two variables, myNum1 and myNum2, and assigns them the values returned by calling the plusMethodInt and plusMethodDouble respectively, with the arguments (8, 5) and (4.3, 6.26) respectively.
+Then, the main method prints out the values of the variables myNum1 and myNum2, along with strings "int: " and "double: " respectively.
+
+So when the program is executed, it will print "int: 13" and "double: 10.56"
+
+### method_overload2.java
+**Code:**
+
+```Java
+public class Main {
+static int addMethod(int numA , int numB)
+{
+return numA + numB;
+
+}
+static double addDouble(double numA , double numB)
+{
+return numA + numB;
+
+ }
+
+public static void main(String[] args){
+int num_intAdd_Answer = addMethod(4,5);
+double num_doubleAdd_Answer = addDouble(3.12,6.12);
+System.out.println("int answer:" + num_intAdd_Answer);
+System.out.println("double answer: " + num_doubleAdd_Answer);
+
+ }
+
+
+}
+
+```
+This Java code defines a class called Main, which contains two static methods called addMethod and addDouble.
+The addMethod method takes two integer arguments (numA and numB) and returns the sum of numA and numB.
+The addDouble method takes two double arguments (numA and numB) and returns the sum of numA and numB.
+
+In the main method, it creates two variables, num_intAdd_Answer and num_doubleAdd_Answer, and assigns them the values returned by calling the addMethod and addDouble respectively, with the arguments (4,5) and (3.12,6.12) respectively.
+Then, the main method prints out the values of the variables num_intAdd_Answer and num_doubleAdd_Answer, along with strings "int answer:" and "double answer: " respectively.
+
+So when the program is executed, it will print "int answer: 9" and "double answer: 9.24"

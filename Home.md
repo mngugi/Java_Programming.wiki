@@ -591,5 +591,95 @@ public class Customer {
 
 ```
 
+This is a basic Java program that defines a class called "Customer". The class has a private instance variable called "Cname" which is used to store the name of a customer. The class also has two methods:
+
+    `getName()` which returns the value of the Cname variable and
+    `setName(String newCname) which sets the value of the Cname variable to the value passed as the parameter newCname.
+
+The getName() method allows external classes to access the private Cname variable in a controlled manner, while the setName(String newCname) method allows external classes to change the value of Cname variable.
+
+The keyword this is used to refer to the current object's variables or methods, here it is used to refer to the instance variable Cname.
+
+It can be used like this:
+
+
+`Customer c1 = new Customer();`
+`c1.setName("John");`
+`System.out.println(c1.getName());`
+
+This will output:
+
+`John`
+
+
 ---
 
+### Encapsulation_BankCustomer.java
+**Code:**
+
+```Java
+public class Main {
+	public static void main (String[] args){
+		Customer obj = new Customer();
+		obj.setName("Mutinda katungi");
+		System.out.println(obj.getName());
+	}
+}
+```
+This is a Java program that creates an instance of the "Customer" class and uses its methods to set and get the customer's name.
+
+Here's how the program works:
+
+    The program defines a main method, which is the entry point for the program.
+    Inside the main method, an object of the "Customer" class is created and assigned to the variable "obj".
+    The setName method is called on the object with the string "Mutinda katungi" passed as an argument. This sets the value of the Cname variable to "Mutinda katungi".
+    The getName method is called on the object, it returns the value of the Cname variable which is "Mutinda katungi" and it is printed to the console using the "System.out.println" statement.
+
+The output of the program will be the name passed to the setName method, in this case "Mutinda katungi".
+
+---
+
+### Encapsulation_Customer
+**Code:**
+
+```java
+public class Encapsulation_Customer {
+	private String Cname;
+	
+	
+	public String getName(){
+		return Cname;
+	
+	}
+
+	public void setName(String newCname){
+		this.Cname = newCname;	
+	
+	}
+}
+
+```
+
+This is a Java program that demonstrates encapsulation, a fundamental principle of object-oriented programming (OOP). Encapsulation refers to the practice of keeping the internal state and behavior of an object hidden from the outside world and only exposing a public interface (also called an API) for interacting with the object.
+
+This specific program defines a class called "Encapsulation_Customer" which has a private instance variable called "Cname" which is used to store the name of a customer. The class also has two methods:
+
+    `getName()` which returns the value of the Cname variable and
+   ` setName(String newCname)` which sets the value of the Cname variable to the value passed as the parameter newCname.
+
+The getName() method allows external classes to access the private Cname variable in a controlled manner, while the setName(String newCname) method allows external classes to change the value of Cname variable.
+
+By keeping the instance variable Cname private, the class ensures that the value of Cname can only be accessed and modified through the provided methods, and not directly. This protects the internal state of the object and ensures that it can't be changed in an unexpected or invalid way.
+
+It can be used like this:
+
+```
+
+Encapsulation_Customer obj = new Encapsulation_Customer();
+obj.setName("John");
+System.out.println(obj.getName());
+
+```
+This will output:
+
+`John`

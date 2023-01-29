@@ -163,6 +163,29 @@ Also, to make this class more usable, you may want to add methods to insert and 
 
 ---
 
+#### multiarray.java
+**Code:**
+
+```Java
+public class Main {
+   public static void main(String[] args){
+   int[][] num = {{1,2,3,4,5,6}, {5,6,7,8,9,10}};
+   for (int i = 0; i < num.length; ++i){
+     for(int j = 0; j< num[i].length; ++j) {
+       System.out.println(num[i][j]);
+     }
+   
+   }
+}
+
+}
+
+```
+
+This Java code defines a class called "Main" that contains a main method. The main method declares a 2-dimensional array called "num" and assigns values to it. The method then uses nested for loops to iterate through the array and print each element of the array. It first loops through the outer array using the length of the array and for each outer element it loops through the inner array using the length of the inner array and prints the inner array elements.
+
+---
+
 
 ### Compute_CircleArea.java
 **Code:**
@@ -1050,3 +1073,7 @@ In the main method, it creates two variables, num_intAdd_Answer and num_doubleAd
 Then, the main method prints out the values of the variables num_intAdd_Answer and num_doubleAdd_Answer, along with strings "int answer:" and "double answer: " respectively.
 
 So when the program is executed, it will print "int answer: 9" and "double answer: 9.24"
+
+---
+
+

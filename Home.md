@@ -683,3 +683,144 @@ System.out.println(obj.getName());
 This will output:
 
 `John`
+
+---
+
+### Modifier_Default
+**Code:**
+
+```Java
+package bank;
+
+class Bank_Acct{
+	public static void main(String[] args){
+	System.out.println("Account Details");
+	}
+
+}
+
+
+```
+
+This program defines a class called "Bank_Acct" which is in a package called "bank".
+
+The class contains a single method called main. The main method is the entry point for a Java program and is where the program starts executing. In this case, the method contains a single statement System.out.println("Account Details"), which prints the string "Account Details" to the console.
+
+This program does not have any other functionality. It simply prints "Account Details" on the console when executed.
+
+This program can be run by executing the command java bank.Bank_Acct in the command line.
+
+It is important to note that if this class is intended to be used as a blueprint for creating bank account objects in a larger program, it should probably contain other methods and variables to represent the account details and functionality that a bank account would have.
+
+### Modifier_Private.java
+**Code:**
+
+```java
+class Bank_Acct{
+	private String CName= "Dan Joe";
+	private String Cemail= "dan.joe@gmail.com";
+	private String Address= "PO Box 555 Mombasa";
+	private int age= 32;
+	private String phoneNumber = "+254733777214";
+		
+public static void main(String[] args){
+	
+	Bank_Acct obj = new Bank_Acct();
+	System.out.println("Name: " + obj.CName);
+	System.out.println("Email: " + obj.Cemail);
+	System.out.println("Address: " + obj.Address);
+	System.out.println("Age: " + obj.age);
+	System.out.println("Mobile:"  + obj.phoneNumber);
+
+     }
+}
+
+```
+This program defines a class called "Bank_Acct" which contains several private class level variables (CName, Cemail, Address, age, phoneNumber) that store the name, email, address, age, and phone number of a customer respectively. These variables are initialized with default values at the time of declaration.
+
+The class also contains a main method, which is the entry point for the program. Inside the main method, an object of the Bank_Acct class is created, and the values of the private variables are accessed and printed to the console using the dot notation.
+
+This program will output the following:
+
+```Java
+
+Name: Dan Joe
+Email: dan.joe@gmail.com
+Address: PO Box 555 Mombasa
+Age: 32
+Mobile: +254733777214
+
+```
+It is important to note that the variables are private and can only be accessed within the class where they are defined, if you want to access these variables from other class you will have to create a public getter methods to access them.
+
+### Modifiers.java
+**Code:**
+
+```Java
+//Private class modifier
+
+class Bank_Acct{
+	private String CName= "Dan Joe";
+	private String Cemail= "dan.joe@gmail.com";
+	private String Address= "PO Box 555 Mombasa";
+	private int age= 32;
+	//private double phoneNumber = 254733777214;
+		
+public static void main(String[] args){
+	
+	Bank_Acct obj = new Bank_Acct();
+	System.out.println("Name: " + obj.CName);
+
+     }
+}
+
+```
+
+
+This program is similar to the previous one, the difference is that it is missing the phoneNumber variable, and also the phoneNumber variable type is different from the previous program.
+
+The class "Bank_Acct" contains private class level variables (CName, Cemail, Address, age) that store the name, email, address, and age of a customer respectively. These variables are initialized with default values at the time of declaration.
+
+The class also contains a main method, which is the entry point for the program. Inside the main method, an object of the Bank_Acct class is created, and the value of the private variable CName is accessed and printed to the console using the dot notation.
+
+This program will output the following:
+
+
+`Name: Dan Joe`
+
+It is important to note that the variables are private and can only be accessed within the class where they are defined, if you want to access these variables from other class you will have to create a public getter methods to access them.
+
+
+
+
+---
+
+### Bank.java
+**Code:**
+
+```java
+package Bank;
+
+public class _bank{
+
+	public static void main(String[] args) {
+		System.out.println("My Bank");
+
+     }
+}
+
+
+```
+This program defines a class called "_bank" which is in a package called "Bank".
+
+The class contains a single method called main. The main method is the entry point for a Java program and is where the program starts executing. In this case, the method contains a single statement System.out.println("My Bank"), which prints the string "My Bank" to the console.
+
+This program does not have any other functionality. It simply prints "My Bank" on the console when executed.
+
+This program can be run by executing the command java Bank._bank in the command line.
+
+It is important to note that if this class is intended to be used as a blueprint for creating bank objects in a larger program, it should probably contain other methods and variables to represent the bank details and functionality that a bank would have.
+
+---
+
+

@@ -504,3 +504,92 @@ After the for loop, the program prints the final value of the add variable conca
 This program will print the sum of numbers from 0 to 4 on the console with the string "numbers: " before the sum. The sum would be 10.
 
 ---
+
+### Constructor.java
+**Code:**
+```java
+
+public class Main {
+
+String construct;
+
+
+public Main(){
+
+construct = "Any string";
+
+}
+
+public static void main (String[] args){
+     Main obj = new Main();
+     System.out.println(obj.construct);
+
+  }
+
+}
+
+```
+
+This is a basic Java program that defines a class called "Main" and creates an instance of the class in the main method. The class has one instance variable called "construct" which is initialized to the string "Any string" in the constructor. In the main method, an object of the Main class is created and its "construct" variable is printed to the console using the "System.out.println" statement. The output of the program would be "Any string".
+
+---
+
+### ConvertCurrency_input.java
+**Code:**
+
+```Java
+import java.util.Scanner;
+public class Main {
+   public static void main(String[] args){
+   Scanner input = new Scanner(System.in);
+   int pound = input.nextInt();
+   double one_pound = 0.454;
+   double convert = pound * one_pound ; 
+    
+    System.out.println( +pound+  " pounds in kilograms is " +convert+ " Kilograms " );
+    
+         
+   }
+
+}
+
+```
+
+This is a Java program that uses the Scanner class to take input from the user in the form of an integer (number of pounds) and converts it to kilograms using a conversion factor. The program then prints out the result of the conversion.
+
+Here's how the program works:
+
+    The program imports the Scanner class from the java.util package so that it can take input from the user.
+    In the main method, an object of the Scanner class is created and assigned to the variable "input".
+    The program uses the nextInt() method of the Scanner class to take an integer input from the user and assigns it to the variable "pound".
+    The program declares a variable "one_pound" with a value of 0.454, which is the conversion factor from pounds to kilograms.
+    The program multiplies the user input (in pounds) by the conversion factor and assigns the result to the variable "convert".
+    The program uses the "System.out.println" statement to print the result of the conversion to the console, along with an explanatory message.
+
+The output of the program will be the number of pounds entered by the user and the equivalent weight in kilograms.
+
+---
+
+### Customer.java
+**Code:**
+
+```Java
+public class Customer {
+	private String Cname;
+	
+	
+	public String getName(){
+		return Cname;
+	
+	}
+
+	public void setName(String newCname){
+		this.Cname = newCname;	
+	
+	}
+}
+
+```
+
+---
+

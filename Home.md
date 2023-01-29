@@ -844,6 +844,25 @@ This program can be run by executing the command java Bank._bank in the command 
 
 It is important to note that if this class is intended to be used as a blueprint for creating bank objects in a larger program, it should probably contain other methods and variables to represent the bank details and functionality that a bank would have.
 
+
+
+### packageTest.java
+**Code:**
+
+```Java
+import bank.*;
+
+class test{
+	public static void main(String[] args){
+	
+	
+	}
+
+}
+
+```
+This Java code defines a class called "test" that contains a main method. The class also has an import statement which imports all classes from the package "bank". This means that any class in the "bank" package can be used in the "test" class without having to specify the package name. But the main method is empty and doesn't do anything.
+
 ---
 
 ### mapHash.java

@@ -1095,4 +1095,47 @@ So when the program is executed, it will print "int answer: 9" and "double answe
 
 ---
 
+### Recursion.java
+**Code:**
+
+```Java
+public class Main {
+    public static void main(String[] args){
+     int result = sum(10);
+     System.out.println(result);
+    
+        }
+        
+    public static int sum(int num) {
+      if (num > 0) {
+         return num + sum(num -1);
+      } else {
+        return 0;
+      
+      }
+    
+    }    
+}
+
+```
+This Java code defines a class "Main" with a main method that calls the method "sum" with an argument of 10. The "sum" method takes an integer as an argument and returns the sum of all positive integers up to the input integer using recursion. If the input integer is 0 or negative, it returns 0. The result of the "sum" method is printed to the console.
+
+---
+
+### Scope.java
+**Code:**
+
+```Java
+public class Main {
+        public static void main(String[] args){
+        
+        int numA = 1000;
+        System.out.println(numA);
+        }
+}
+
+```
+This Java code defines a class "Main" with a main method that declares an integer variable "numA" with the value 1000 and then prints the value of "numA" to the console. The program will output "1000".
+
+---
 

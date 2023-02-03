@@ -1315,3 +1315,76 @@ Meat
  Fish
 
 ```
+
+### type-casting.java
+**Code:**
+
+```java
+public class Main {
+  public static void main(String[] args) {
+    int myInt = 9;
+    double myDouble = myInt; // Automatic casting: int to double
+
+    System.out.println(myInt);      // Outputs 9
+    System.out.println(myDouble);   // Outputs 9.0
+    
+    double numDouble = 9.78d;
+    int num = (int) numDouble;
+    
+    System.out.println(numDouble);      // 
+    System.out.println(num); 
+  }
+}
+
+```
+
+This program declares two variables, one integer (myInt) and one double (myDouble). The integer is assigned the value 9, and then the value of myInt is automatically casted to double and assigned to myDouble.
+
+The program then outputs the values of both myInt and myDouble, with the output for myInt being 9 and the output for myDouble being 9.0.
+
+Next, the program declares another double (numDouble) and assigns it the value 9.78d, and then casts it to int and assigns it to the integer variable num.
+
+The program then outputs the values of numDouble and num, with the output for numDouble being 9.78 and the output for num being 9.
+
+Overall, this program demonstrates how automatic casting works in Java, and how casting can be used to convert one data type to another.
+
+---
+
+### types.java
+**Code:**
+
+```Java
+public class Main {
+   public static void main(String[] args){
+   
+   int num= 10000000;
+   long numL = 15000L;
+   float numF = 53e3f;
+   double numD = 12e002;
+   
+   System.out.println(numD);
+   System.out.println(numF);
+   System.out.println(num);
+   System.out.println(numL);
+      
+   }
+
+}
+
+```
+
+This program defines 4 different types of numbers, num, numL, numF and numD and prints their values.
+
+The num is an integer with a value of 10000000. The numL is a long with a value of 15000.
+The numF is a float with a value of 53000.0. The numD is a double with a value of 12000.0.
+
+The program outputs:
+
+```
+12000.0
+53000.0
+10000000
+15000
+
+```
+

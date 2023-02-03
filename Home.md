@@ -1202,4 +1202,116 @@ public class Main {
 ```
 This Java code defines a class "Main" with a main method that takes in an integer input from the user and determines whether the input is an even or odd number. The code uses a Scanner object to read the input and the nextInt() method to read an integer from the input stream. Then, it uses the modulo operator % to check if the input number is divisible by 2. If the remainder is 0, it prints "Number is even". Otherwise, it prints "Odd number".
 
+### strings.java
+**Code:**
 
+```java
+public class Main{
+   public static void main(String[] args){
+   
+   String characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+   System.out.println("Characters : " + characters);
+   System.out.println("Character count: " + characters.length());
+      
+   }
+
+}
+
+```
+
+This Java code defines a class "Main" with a main method that creates a string variable "characters" that contains the uppercase alphabets from A to Z. Then it prints the value of the string "characters" and the length of the string using the length() method. The program will 
+
+**output:**
+```java
+
+Characters: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Character count: 26
+
+```
+### switch.java
+**Code:**
+
+```Java
+public class Main {
+   public static void main(String[] args)
+   {
+    int day = 7;
+    switch (day){
+    
+    case 1 :
+     System.out.println("Monday");
+     break; 
+    case 2 :
+     System.out.println("Tuseday"); 
+     break; 
+    case 3 :
+     System.out.println("Wednesday");
+     break; 
+    case 4 :
+     System.out.println("Thusrday");  
+     break; 
+    case 5 :
+     System.out.println("Friday");
+     break; 
+    case 6 :
+     System.out.println("Satureday"); 
+     break; 
+    case 7:
+     System.out.println("Sunday");
+    break;  
+         
+    }
+   
+   }
+}
+
+```
+
+This Java code defines a class "Main" with a main method that declares an integer variable day with the value 7. Then it uses a switch statement to match the value of day with various cases. If the value of day is 1, it outputs "Monday", if it's 2, it outputs "Tuesday", and so on, up to case 7 which outputs "Sunday". The break statements are used to exit the switch statement after a case has been executed. In this example, the program will output:
+
+**Output:**
+`Sunday`
+
+
+### switch_example.java
+**Code:**
+
+```java
+public class Main{
+enum Foods {
+Fruits,
+Meat,
+Cereals,
+Vegitables
+
+}
+
+        public static void main(String[] args){
+                Foods food_types = Foods.Meat;
+                
+                switch(food_types){
+                case Fruits:
+                        System.out.println("Fruits\n Apple\n Banana\n Oranga\n");
+                        break;
+                case Meat:
+                        System.out.println("Meat\n Pork\n Beef\n Fish\n");
+                        break;        
+                case Vegitables:
+                        System.out.println("Vegis\n Kare\n Cabagges\n Carrots\n");
+                        break;  
+                }
+        
+        }
+        
+    }
+
+```
+This Java code defines a class "Main" that uses an enumeration Foods to declare 4 constant values Fruits, Meat, Cereals, and Vegetables. The main method of the class creates a variable food_types of type Foods and assigns the value Foods.Meat to it. Then, it uses a switch statement to match the value of food_types with the constant values in the enumeration. If the value of food_types is Fruits, it outputs "Fruits\n Apple\n Banana\n Oranga\n", if it's Meat, it outputs "Meat\n Pork\n Beef\n Fish\n", and so on. The break statements are used to exit the switch statement after a case has been executed. In this example, the program will output:
+
+```Java
+Meat
+ Pork
+ Beef
+ Fish
+
+```

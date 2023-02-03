@@ -1139,3 +1139,67 @@ This Java code defines a class "Main" with a main method that declares an intege
 
 ---
 
+### numbers.java
+**Code:**
+
+```Java
+public class main {
+   public static void main(String[] args) {
+      System.out.println(6);
+      System.out.println(623);
+      System.out.println(6);
+      System.out.println(6+623);
+      System.out.println(6*623);
+      int numA = 60023;
+      int numB = 623;
+      
+      System.out.println(numA);
+      System.out.println(numB);
+      System.out.println(numA/numB);
+      
+   }
+}
+
+```
+
+This Java code defines a class "main" with a main method that performs several operations and outputs the results to the console. The operations include:
+
+    Printing the integer value 6
+    Printing the integer value 623
+    Printing the integer value 6 again
+    Printing the result of 6 + 623
+    Printing the result of 6 * 623
+    Declaring two integer variables "numA" with the value 60023 and "numB" with the value 623
+    Printing the values of "numA" and "numB"
+    Printing the result of "numA" divided by "numB".
+
+The program will output the results of these operations in the order they are performed.
+
+---
+
+### oddnumber_example.java
+**Code:**
+
+```java
+import java.util.Scanner;
+public class Main {
+        public static void main(String args[]){
+        
+        int number;
+        Scanner input = new Scanner(System.in);
+        number = input.nextInt();
+        
+        if(number % 2== 0)
+                System.out.println(number+ " Number is even");
+        else
+                System.out.println(number+ " Odd number");
+        
+     }
+
+}
+
+
+```
+This Java code defines a class "Main" with a main method that takes in an integer input from the user and determines whether the input is an even or odd number. The code uses a Scanner object to read the input and the nextInt() method to read an integer from the input stream. Then, it uses the modulo operator % to check if the input number is divisible by 2. If the remainder is 0, it prints "Number is even". Otherwise, it prints "Odd number".
+
+

@@ -1387,4 +1387,48 @@ The program outputs:
 15000
 
 ```
+### volume-cylinder_input.java
+**Code:**
 
+```java
+import java.util.Scanner; 
+
+public class Main{
+   public static void main(String[] args){
+   Scanner input = new Scanner(System.in);
+   double pi = 3.1456;
+   int radius = input.nextInt();
+   int length = input.nextInt();
+   double Area = pi * (radius * radius);
+   double Volume = Area * length;
+   
+   System.out.println("Enter the radius of a Cylinder: " +radius);
+   System.out.println("Enter the length of a Cylinder: " +length);
+   System.out.println("Area of the Cylinder is: " +Area);
+   System.out.println("Volume of the Cylinder is: " +Volume);
+     
+   }
+}
+
+```
+This program is a simple implementation of finding the area and volume of a cylinder using the radius and length inputs given by the user. The values are calculated using the formulas for the area of a circle (Pi * r^2) and the volume of a cylinder (Area * Length). The results are then printed out to the console.
+
+### while.java
+**Code:**
+
+```Java
+
+public class Main{
+   public static void main(String[] args){
+   int i = 0;
+   while (i < 10) {
+   System.out.println(i);
+   i++;
+   }
+   
+  }
+}
+```
+This is a Java program that prints the numbers from 0 to 9. The while loop continues to execute until the value of the variable i is less than 10. On each iteration, the value of i is incremented by 1, and the current value of i is printed to the console.
+
+---
